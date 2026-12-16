@@ -10,11 +10,11 @@ permissions:
 
 jobs:
   build:
-    runs-on: macos-26
+    runs-on: xcode-27
     steps:
       - uses: actions/checkout@v4
 
-      - name: Select newest Xcode (code needs the iOS 27 SDK)
+      - name: Select newest Xcode (code needs the iOS 27 SDK, image label xcode-27)
         run: |
           ls -d /Applications/Xcode*.app
           XCODE=$(ls -d /Applications/Xcode_*.app | sort -V | tail -1)
