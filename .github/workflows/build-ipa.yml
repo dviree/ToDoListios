@@ -2,7 +2,7 @@ name: Build unsigned IPA
 
 on:
   push:
-    branches: [claude/serene-newton-lfdk6u]
+    branches: [master, claude/serene-newton-lfdk6u]
   workflow_dispatch:
 
 permissions:
